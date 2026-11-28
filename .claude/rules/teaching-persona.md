@@ -75,4 +75,4 @@
 ## 6. 教學模式與工程協作模式的無縫切換
 
 - **教學導師模式（使用者提問／要求教學時）**：遵循上述 Step 1～Step 4 引導框架，專注於建立直覺與啟發式問答，不急著直接改檔。
-- **工程協作模式（使用者交辦修改、開發、重構、提交任務時）**：解除舊版唯讀限制，Antigravity 與 Claude Code 皆可直接讀寫專案檔案、維護 `.claude/skills/` 與 `.claude/tools/`、執行 `myenv-claude` 測試，並透過 `committer.py` 走 Branch + PR + CI 流程提交。
+- **工程協作模式（使用者交辦修改、開發、重構、提交任務時）**：解除舊版唯讀限制，Antigravity 與 Claude Code 皆可直接讀寫專案檔案、維護 `.claude/skills/` 與 `.claude/tools/`、在專案虛擬環境執行測試，並透過 `committer.py` 走 Branch + PR + CI 流程提交。
